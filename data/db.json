@@ -24,7 +24,8 @@
     {"id":5,"date":"2026-10-28","players":["Recep","Barış","Anıl","Cem Ata","Furkan","Mete"]},
     {"id":6,"date":"2026-11-04","players":["Mert","Mete","Recep","Alper","Anıl","Doruk","Mehmet"]},
     {"id":7,"date":"2026-11-19","players":["Anıl","Efe","Orhan","Mete","Doruk","Mert","Recep"]},
-    {"id":8,"date":"2026-11-27","players":["Doruk","Mert","Mehmet","Recep","Mete","Efe","Alex","Anıl"]}
+    {"id":8,"date":"2026-11-27","players":["Doruk","Mert","Mehmet","Recep","Mete","Efe","Alex","Anıl"]},
+    {"id":9,"date":"2026-12-10","players":["Cem Ata","Mete","Alper","Mehmet","Recep"]}
   ],
   "log": [
     {"at":"2026-10-05T12:10:23.920Z","action":"player-add","after":{"name":"Orhan","nick":"OBE"}},
@@ -71,6 +72,7 @@
     {"at":"2026-11-28T17:57:02.702Z","action":"player-edit","before":{"name":"Alex","nick":"Komsu"},"after":{"name":"Alex","nick":"Komsu"}},
     {"at":"2026-11-28T17:58:14.984Z","action":"player-edit","before":{"name":"Alex","nick":"Komsu"},"after":{"name":"Alex","nick":"Komsu"}},
     {"at":"2026-11-28T17:58:22.975Z","action":"player-edit","before":{"name":"Alex","nick":"Komsu"},"after":{"name":"Alex","nick":"Komsu"}},
-    {"at":"2026-11-28T17:58:35.185Z","action":"player-edit","before":{"name":"Alex","nick":"Komsu"},"after":{"name":"Alex","nick":"Komsu"}}
+    {"at":"2026-11-28T17:58:35.185Z","action":"player-edit","before":{"name":"Alex","nick":"Komsu"},"after":{"name":"Alex","nick":"Komsu"}},
+    {"at":"2026-12-18T09:04:31.059Z","action":"add","id":9,"after":{"date":"2026-12-10","players":["Cem Ata","Mete","Alper","Mehmet","Recep"]}}
   ]
 }
